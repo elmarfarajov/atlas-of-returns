@@ -1,0 +1,17 @@
+country,max_drawdown,peak,trough,recovered,years_underwater,still_under
+Portugal,-0.98385,1973,1984,,47,True
+Germany,-0.978621,1923,1948,1960,37,False
+France,-0.976736,1942,1977,,78,True
+Japan,-0.940937,1937,1948,1961,24,False
+Italy,-0.858609,1961,1977,1998,37,False
+Spain,-0.849885,1973,1980,1996,23,False
+Finland,-0.84541,1916,1921,1935,19,False
+Belgium,-0.792761,1910,1918,1928,18,False
+Sweden,-0.771454,1912,1921,1945,33,False
+UK,-0.716637,1972,1974,1983,11,False
+Norway,-0.701213,1916,1921,1934,18,False
+Switzerland,-0.625677,1914,1921,1926,12,False
+Australia,-0.588284,1969,1974,1980,11,False
+Netherlands,-0.560931,1999,2008,2017,18,False
+USA,-0.518756,1928,1932,1935,7,False
+Denmark,-0.497823,2007,2008,2013,6,False

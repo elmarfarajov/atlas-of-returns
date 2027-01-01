@@ -59,7 +59,9 @@ def real_panel(d: pd.DataFrame) -> pd.DataFrame:
     for name, col in {**ASSETS, **WEALTH}.items():
         out[name] = (1 + d[col]) / (1 + out["inflation"]) - 1
         out[f"{name}_nominal"] = d[col]
-    out["gdp_growth"] = d.groupby("country")["rgdpmad"].pct_change()
+    # rgdpmad is Maddison real GDP *per capita*; total real GDP = per capita x population
+    out["gdp_pc_growth"] = d.groupby("country")["rgdpmad"].pct_change()
+    out["gdp_growth"] = (d["rgdpmad"] * d["pop"]).groupby(d["country"]).pct_change()
     out["crisis"] = d["crisisJST"]
     return out.reset_index(drop=True)
 
