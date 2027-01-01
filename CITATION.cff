@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the JST Macrohistory Database for the data."
+title: "Atlas of Returns: 150 years of markets, drawn and modelled"
+authors:
+  - family-names: Farajov
+    given-names: Elmar
+version: 0.1.0
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/elmarfarajov/atlas-of-returns"
+keywords:
+  - asset returns
+  - economic history
+  - capital market expectations
+  - data visualisation
+  - housing returns
+references:
+  - type: article
+    title: "The Rate of Return on Everything, 1870-2015"
+    authors:
+      - family-names: Jordà
+        given-names: Òscar
+      - family-names: Knoll
+        given-names: Katharina
+      - family-names: Kuvshinov
+        given-names: Dmitry
+      - family-names: Schularick
+        given-names: Moritz
+      - family-names: Taylor
+        given-names: Alan M.
+    journal: "Quarterly Journal of Economics"
+    year: 2019
+  - type: article
+    title: "Macrofinancial History and the New Business Cycle Facts"
+    authors:
+      - family-names: Jordà
+        given-names: Òscar
+      - family-names: Schularick
+        given-names: Moritz
+      - family-names: Taylor
+        given-names: Alan M.
+    journal: "NBER Macroeconomics Annual"
+    year: 2017
