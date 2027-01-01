@@ -6,7 +6,7 @@ toolkit, tables, a note, tests and a release.
 | # | Chapter | Model | Status |
 |---|---|---|---|
 | 1 | The rate of return on everything | Volatility drag, Grinold-Kroner building blocks, time diversification | v0.1.0 |
-| 2 | Equities around the world | Gordon growth and implied equity premium | planned |
+| 2 | Equities around the world | Gordon growth, implied equity premium, predictive regressions | v0.2.0 |
 | 3 | Houses: the forgotten asset | Rent-price DCF, user cost of housing | planned |
 | 4 | Bonds and inflation | Fisher equation, duration and real yields | planned |
 | 5 | Financial crises | Event study of returns around crises | planned |

@@ -4,8 +4,8 @@ title: "Atlas of Returns: 150 years of markets, drawn and modelled"
 authors:
   - family-names: Farajov
     given-names: Elmar
-version: 0.1.0
-date-released: 2027-01-01
+version: 0.2.0
+date-released: 2027-01-02
 license: MIT
 repository-code: "https://github.com/elmarfarajov/atlas-of-returns"
 keywords:

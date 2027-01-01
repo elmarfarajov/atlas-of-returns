@@ -332,25 +332,25 @@ descriptive shares, not probabilities with a sampling distribution.
 
 | country     | r    | g    |   years | gap   |
 |:------------|:-----|:-----|--------:|:------|
-| Australia   | 5.9% | 1.8% |     117 | 4.1%  |
-| Belgium     | 6.2% | 1.6% |     114 | 4.6%  |
-| Denmark     | 7.4% | 1.9% |     140 | 5.5%  |
-| Finland     | 9.6% | 2.9% |      98 | 6.7%  |
-| France      | 4.9% | 1.9% |     143 | 3.0%  |
-| Germany     | 7.1% | 1.7% |     116 | 5.3%  |
-| Italy       | 5.0% | 3.0% |      86 | 2.0%  |
-| Japan       | 5.5% | 3.1% |      75 | 2.4%  |
-| Netherlands | 5.5% | 1.9% |     121 | 3.6%  |
-| Norway      | 6.8% | 2.2% |     139 | 4.6%  |
-| Portugal    | 5.9% | 2.9% |      72 | 3.0%  |
-| Spain       | 4.6% | 2.4% |     112 | 2.2%  |
-| Sweden      | 7.4% | 2.2% |     137 | 5.2%  |
-| Switzerland | 5.6% | 1.4% |     113 | 4.2%  |
-| UK          | 4.7% | 1.6% |     117 | 3.2%  |
-| USA         | 6.1% | 1.9% |     130 | 4.1%  |
+| Australia   | 5.9% | 3.4% |     117 | 2.4%  |
+| Belgium     | 6.2% | 2.2% |     114 | 4.0%  |
+| Denmark     | 7.4% | 2.7% |     140 | 4.8%  |
+| Finland     | 9.6% | 3.4% |      98 | 6.1%  |
+| France      | 4.9% | 2.4% |     143 | 2.5%  |
+| Germany     | 7.1% | 2.7% |     116 | 4.4%  |
+| Italy       | 5.0% | 3.4% |      86 | 1.6%  |
+| Japan       | 5.5% | 3.8% |      75 | 1.7%  |
+| Netherlands | 5.5% | 3.0% |     121 | 2.5%  |
+| Norway      | 6.8% | 3.0% |     139 | 3.9%  |
+| Portugal    | 5.9% | 3.2% |      72 | 2.6%  |
+| Spain       | 4.6% | 3.2% |     112 | 1.4%  |
+| Sweden      | 7.4% | 2.8% |     137 | 4.6%  |
+| Switzerland | 5.6% | 2.3% |     113 | 3.4%  |
+| UK          | 4.7% | 2.0% |     117 | 2.7%  |
+| USA         | 6.1% | 3.2% |     130 | 2.8%  |
 
 r exceeded g in 16 of 16 countries, by a median
-4.1 percentage points.
+2.8 percentage points.
 
 **Table 16. Correlation of annual real returns, pooled common sample**
 

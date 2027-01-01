@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "atlas-of-returns"
-version = "0.1.0"
+version = "0.2.0"
 description = "Atlas of Returns: 150 years of equities, housing, bonds and bills in 16 countries, drawn as a visual atlas with a CFA-style model in every chapter."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -57,6 +57,9 @@ ignore = ["E731"]
 [tool.ruff.lint.per-file-ignores]
 # chart titles and captions are prose; breaking them mid-sentence hurts more than it helps
 "src/atlas/gallery/day*.py" = ["E501"]
+"src/atlas/equities.py" = ["E501"]
+"src/atlas/gallery/__init__.py" = ["E501"]
+"src/atlas/validation.py" = ["E501"]
 "tools/write_note_*.py" = ["E501"]
 
 [tool.mypy]
@@ -72,7 +75,7 @@ ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
 # the gallery draws with pandas and matplotlib objects whose stubs are looser than the code
-module = ["atlas.gallery.day01"]
+module = ["atlas.gallery.day01", "atlas.gallery.day02"]
 disallow_any_generics = false
 disable_error_code = ["operator", "str-bytes-safe", "call-overload", "arg-type", "union-attr", "index", "assignment", "misc"]
 
